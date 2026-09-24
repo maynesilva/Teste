@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulários</title>
+    <link rel="stylesheet" href="exerciciostyle.css">
+</head>
+<body>
+    <main class="pagina">
+        <form action="#" class="formulario" method="post">
+            <h1>Formulário de Inscrição</h1>
+            <p>Preencha as informações corretamente</p> 
+            
+            <fieldset>
+                <legend>Dados Pessoais</legend>
+                <div class="linha">
+                    <div class="campo">
+                        <label for="nome">Nome</label>
+                        <input type="text" name="nome" id="nome" minlength="2" required>
+                    </div>
+    
+                    <div class="campo">
+                        <label for="email">E-mail</label>
+                        <input type="email" name="email" id="email" required placeholder="nome@exemplo.com">
+                    </div>
+                </div>
+
+                <div class="linha">
+                    <div class="campo">
+                        <label for="telefone">Telefone</label>
+                        <input type="tel" name="telefone" id="telefone" placeholder="(00) 00000-0000">
+                    </div>
+
+                    <div class="campo">
+                        <label for="datanasc">Data de Nascimento</label>
+                        <input type="date" name="datanasc" id="datanasc">
+                    </div>
+                </div>
+
+                <div class="linha">
+                    <div class="campo">
+                        <label for="idade">Idade</label>
+                        <input type="number" id="idade" name="idade" min="16" max="100">
+                    </div>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Área de interesse</legend>
+
+                <div class="linha1">
+                    <div class="campo">
+                        <label for="cursos">Cursos</label>
+                        <select name="cursos" id="cursos">
+                            <option value="" selected disabled>Selecione...</option>
+                            <option value="moda">Moda</option>
+                            <option value="producaotextil">Produção Textil</option>
+                            <option value="ads">Análise e Desenvolvimento de Sistemas</option>
+                            <option value="seguranca">Segurança da Informação</option>
+                        </select>
+                    </div>
+
+                    <p>Período Preferido</p>
+                    <label class="opcao">
+                        <input type="radio" name="periodo" value="manha" required>
+                        Manhã
+                    </label>
+
+                    <label class="opcao">
+                        <input type="radio" name="periodo" value="tarde" required>
+                        Tarde
+                    </label>
+
+                    <label class="opcao">
+                        <input type="radio" name="periodo" value="noite" required>
+                        Noite
+                    </label>
+
+                    <p>Áreas de Interesse</p>
+                    <label class="opcao">
+                        <input type="checkbox" name="area">Tecnologia
+                    </label>
+                    <label class="opcao">
+                        <input type="checkbox" name="area">Moda
+                    </label>
+                    <label class="opcao">
+                        <input type="checkbox" name="area"> Inteligência Artifical
+                    </label>
+                    <label class="opcao">
+                        <input type="checkbox" name="area"> Dados
+                    </label>
+                    <label class="opcao">
+                        <input type="checkbox" name="area"> Cybersegurança
+                    </label>
+                </div>
+            </fieldset>
+        </form>
+
+    </main>
+</body>
+</html>
