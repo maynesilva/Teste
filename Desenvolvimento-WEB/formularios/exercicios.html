@@ -44,6 +44,22 @@
                         <input type="number" id="idade" name="idade" min="16" max="100">
                     </div>
                 </div>
+
+                <div class="linha">
+                    <div class="campo">
+                        <label for="cidade">Cidade</label>
+                        <input type="text" id="cidade" name="cidade">
+                    </div>
+
+                    <div class="campo">
+                        <label for="estado">Estado</label>
+                        <input type="text" 
+                        id="estado" 
+                        name="estado"
+                        maxlength="2"
+                        placeholder="UF">
+                    </div>
+                </div>
             </fieldset>
 
             <fieldset>
@@ -79,10 +95,10 @@
 
                     <p>Áreas de Interesse</p>
                     <label class="opcao">
-                        <input type="checkbox" name="area">Tecnologia
+                        <input type="checkbox" name="area"> Tecnologia
                     </label>
                     <label class="opcao">
-                        <input type="checkbox" name="area">Moda
+                        <input type="checkbox" name="area"> Moda
                     </label>
                     <label class="opcao">
                         <input type="checkbox" name="area"> Inteligência Artifical
@@ -95,6 +111,44 @@
                     </label>
                 </div>
             </fieldset>
+
+            <fieldset>
+                <legend>Observação</legend>
+                <div class="campo">
+                    <label for="mensagem">Alguma observação?</label>
+
+                    <textarea id="mensagem" 
+                    name="mensagem" 
+                    maxlength="500"
+                    placeholder="Digite a sua mensagem"></textarea>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Senha</legend>
+
+                <div class="linha">
+                <div class="campo">
+                    <label for="senha">Crie sua senha</label>
+                    <input type="password" 
+                    name="senha" 
+                    id="senha"
+                    minlength="8"
+                    required>
+                </div>
+
+                <div class="campo">
+                    <label for="senha">Confira sua senha</label>
+                    <input type="password" 
+                    id="senha" 
+                    name="senha"
+                    minlength="8"
+                    required>
+                </div>
+                </div>
+            </fieldset>
+
+            <button type="submit">Enviar</button>
         </form>
 
     </main>

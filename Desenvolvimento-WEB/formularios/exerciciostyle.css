@@ -48,6 +48,10 @@ body{
     flex-direction: column;
 }
 
+.linha .campo{
+    flex: 1;
+}
+
 fieldset{
     margin: 0 0 24px;
     border: 2px solid var(--primaria);
@@ -70,7 +74,7 @@ legend{
     margin-bottom: 15px;
 }
 
-input, select, option{
+input, select, textarea{
     border-radius: 5px;
     width: 100%;
     padding: 12px;
@@ -89,4 +93,23 @@ input:focus, select:focus, textarea:focus{
     width: auto;
     margin: 0;
     gap: 15px;
+}
+
+textarea{
+    min-height: 130px;
+    resize: vertical;
+}
+
+button{
+    width: 100%;
+    background-color: var(--primaria);
+    color: var(--branco);
+    font: inherit;
+    padding: 12px 24px;
+    border-radius: 15px;
+    border: 1px solid var(--primaria);
+}
+
+button:hover{
+    background-color: var(--primariahover);
 }
